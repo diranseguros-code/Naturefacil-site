@@ -1,0 +1,89 @@
+{
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#02160A",
+          "name": "Verde Profundo"
+        },
+        {
+          "slug": "secondary",
+          "color": "#6EDC8C",
+          "name": "Verde Energia"
+        },
+        {
+          "slug": "text-base",
+          "color": "#0B0F0D",
+          "name": "Preto Técnico"
+        },
+        {
+          "slug": "off-white",
+          "color": "#EDEDED",
+          "name": "Off White"
+        },
+        {
+          "slug": "soft-green",
+          "color": "#A8C9B0",
+          "name": "Verde Suave"
+        },
+        {
+          "slug": "nitro-orange",
+          "color": "#EE6829",
+          "name": "Laranja Nitro"
+        },
+        {
+          "slug": "nitro-blue",
+          "color": "#4169E1",
+          "name": "Nitro Homem"
+        },
+        {
+          "slug": "nitro-pink",
+          "color": "#F49AC2",
+          "name": "Nitro Mulher"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Sora\", sans-serif",
+          "name": "Sora",
+          "slug": "sora"
+        }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "em", "rem", "vh", "vw"],
+      "blockGap": true,
+      "margin": true,
+      "padding": true
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--off-white)",
+      "text": "var(--wp--preset--color--text-base)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--sora)"
+    },
+    "elements": {
+      "h1": {
+        "typography": {
+          "fontWeight": "700"
+        }
+      },
+      "button": {
+        "border": {
+          "radius": "9999px"
+        },
+        "color": {
+          "background": "var(--wp--preset--color--secondary)",
+          "text": "var(--wp--preset--color--primary)"
+        }
+      }
+    }
+  }
+}

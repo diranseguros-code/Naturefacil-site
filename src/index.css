@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Sora", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #02160A;
+  --color-secondary: #6EDC8C;
+  --color-text-base: #0B0F0D;
+  --color-off-white: #EDEDED;
+  --color-soft-green: #A8C9B0;
+  
+  /* Linha NITRO */
+  --color-nitro-orange: #EE6829;
+  --color-nitro-blue: #4169E1;
+  --color-nitro-pink: #F49AC2;
+}
+
+@layer base {
+  body {
+    @apply bg-off-white text-text-base font-sans antialiased;
+  }
+}
